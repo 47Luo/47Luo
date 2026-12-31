@@ -2,12 +2,14 @@
 
 上海财经大学法学院　/　人工智能与著作权法
 
-## [训练复制的边界](https://github.com/47Luo/ai-training-fair-use)
+## [训练复制的边界](https://47luo.github.io/ai-training-fair-use/)
 
-**平台允许下载小说，就能把它用来训练模型吗？**
+**一位连载作者在另一本小说的评论区认出了自己的老读者。**
 
-我把《人工智能数据训练的合理使用问题研究》中的 12 个核心命题整理成一个交互式研究网站。从一份模拟合同出发，你可以改变授权条件，追踪作品在训练中如何被保存，再判断哪些证据能说明读者发生了分流。
+那是一本 AI 写的小说。她读了几章，没找到一句自己的原文，可那个月，她的稿费少了两成。要弄清这两件事有没有关系，她能从哪里查起？
 
-[离线演示 · 下载后打开](https://github.com/47Luo/ai-training-fair-use/blob/main/训练复制的边界-离线演示.html)　[体验模拟案例 ↗](https://47luo.github.io/ai-training-fair-use/)　[浏览论证地图](https://47luo.github.io/ai-training-fair-use/argument/)　[查看项目源码](https://github.com/47Luo/ai-training-fair-use)
+我把《人工智能数据训练的合理使用问题研究》里的一个问题写成了这段虚构故事。你可以陪作者核对账单，也可以去案例展览馆，对读 Google、OpenAI、Anthropic 和 Meta 等相关案件，看看法官怎样看待作品之间的竞争。
 
-<sub>研究节选 · v4.2 预答辩版 · 仅用于研究展示，不构成法律意见</sub>
+[读《读者去了哪里？》](https://47luo.github.io/ai-training-fair-use/)　·　[案例展览馆](https://47luo.github.io/ai-training-fair-use/cases/)　·　[论证地图](https://47luo.github.io/ai-training-fair-use/argument/)　·　[项目与离线演示](https://github.com/47Luo/ai-training-fair-use)
+
+<sub>研究节选 · 仅用于研究展示，不构成法律意见</sub>
